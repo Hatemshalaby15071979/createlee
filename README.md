@@ -8,12 +8,12 @@
 
 <!-- badges:start -->
 
-[![CI](https://github.com/Hatemshalaby15071979/createlee/actions/workflows/Secret%20scan/badge.svg)](https://github.com/Hatemshalaby15071979/createlee/actions)
+[![CI](https://github.com/Hatemshalaby15071979/createlee/actions/workflows/.github/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/createlee/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 [![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/createlee)](https://github.com/Hatemshalaby15071979/createlee/commits/master)
-![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-07))
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
 
-*Measured 2026-12-10 — CI **success**; head `c380fb4` (2026-12-07); Python.*
+*Measured 2026-12-10 — CI **success**; head `3acce79` (2026-12-09); Python.*
 
 <!-- No static test or coverage count is shown here: a frozen
      number decays silently. Run the suite for a current figure;
