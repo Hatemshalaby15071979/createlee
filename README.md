@@ -16,6 +16,7 @@ customers?" audit end to end before any real client data arrives.
 </div>
 
 
+
 <!-- badges:start -->
 
 [![CI](https://github.com/Hatemshalaby15071979/createlee/actions/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/createlee/actions)
@@ -23,7 +24,7 @@ customers?" audit end to end before any real client data arrives.
 [![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/createlee)](https://github.com/Hatemshalaby15071979/createlee/commits/master)
 ![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
 
-*Measured 2026-12-10 — CI **success**; head `3acce79` (2026-12-09); Python.*
+*Measured 2026-12-10 — CI **success**; head `cac2781` (2026-12-09); Python.*
 
 <!-- No static test or coverage count is shown here: a frozen
      number decays silently. Run the suite for a current figure;
